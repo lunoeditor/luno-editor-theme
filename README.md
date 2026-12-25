@@ -35,6 +35,20 @@
 
 **Readable by design:** in every theme, body text, muted text, links and accent buttons are tested to meet the WCAG AA contrast ratio of 4.5:1.
 
+## Gallery
+
+| Aurora | Midnight |
+| --- | --- |
+| ![Aurora theme](assets/screenshots/aurora.png) | ![Midnight theme](assets/screenshots/midnight.png) |
+| **Paper** | **Nord** |
+| ![Paper theme](assets/screenshots/paper.png) | ![Nord theme](assets/screenshots/nord.png) |
+| **Forest** | **Sakura** |
+| ![Forest theme](assets/screenshots/forest.png) | ![Sakura theme](assets/screenshots/sakura.png) |
+| **Brutalist** | **Glass** |
+| ![Brutalist theme](assets/screenshots/brutalist.png) | ![Glass theme](assets/screenshots/glass.png) |
+| **Terminal** | **High contrast** |
+| ![Terminal theme](assets/screenshots/terminal.png) | ![High contrast theme](assets/screenshots/contrast.png) |
+
 ## Install
 
 ```bash
@@ -117,7 +131,7 @@ npm run typecheck
 npm test
 ```
 
-Publishing a GitHub release runs the `Publish to npm` workflow, which needs an `NPM_TOKEN` repository secret.
+Releasing: bump `version` in `package.json`, then publish a GitHub release. The `Publish to npm` workflow uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers), so no token is stored. The first version has to be published by hand (`npm run build && npm publish --access public`). After that, add this repository and `publish.yml` as a trusted publisher in the package settings, and allow `npm publish`.
 
 ## License
 
