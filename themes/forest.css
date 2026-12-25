@@ -1,0 +1,32 @@
+/* Forest: mossy dark greens with a soft, organic shape. */
+.luno[data-luno-theme='forest'],
+.luno-content[data-luno-theme='forest'] {
+  color-scheme: dark;
+  --luno-bg: #13211b;
+  --luno-fg: #e3ede2;
+  --luno-muted: #93aa99;
+  --luno-border: #2b4336;
+  --luno-accent: #8fd694;
+  --luno-accent-fg: #0d1a12;
+  --luno-toolbar-bg: #1a2d24;
+  --luno-toolbar-fg: #c6dbc9;
+  --luno-hover-bg: #253f31;
+  --luno-active-bg: #2f5a40;
+  --luno-active-fg: #c9f5cd;
+  --luno-popover-bg: #1c3027;
+  --luno-shadow: 0 16px 36px rgb(0 0 0 / 0.45);
+  --luno-radius: 22px 6px 22px 6px;
+  --luno-button-radius: 10px 3px 10px 3px;
+  --luno-content-font: Cambria, 'Times New Roman', serif;
+  --luno-link: #b7e8a0;
+  --luno-code-bg: #1d3328;
+  --luno-quote-border: #c9a66b;
+  --luno-table-border: #33503f;
+  --luno-table-header-bg: #1d3328;
+  --luno-match-bg: #e9d985;
+}
+.luno[data-luno-theme='forest'] .luno-toolbar { border-radius: 22px 6px 0 0; padding: 8px 14px; }
+.luno[data-luno-theme='forest'] .luno-popover,
+.luno[data-luno-theme='forest'] .luno-balloon { border-radius: 12px 4px 12px 4px; }
+.luno[data-luno-theme='forest'] .luno-content h1,
+.luno[data-luno-theme='forest'] .luno-content h2 { color: #b7e8a0; }

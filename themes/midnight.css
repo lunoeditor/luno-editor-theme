@@ -1,0 +1,27 @@
+/* Midnight: deep navy for night writing. */
+.luno[data-luno-theme='midnight'],
+.luno-content[data-luno-theme='midnight'] {
+  color-scheme: dark;
+  --luno-bg: #0f172a;
+  --luno-fg: #e2e8f0;
+  --luno-muted: #8b9bb4;
+  --luno-border: #24324d;
+  --luno-accent: #38bdf8;
+  --luno-accent-fg: #06121f;
+  --luno-toolbar-bg: #131d33;
+  --luno-toolbar-fg: #c3d0e4;
+  --luno-hover-bg: #1d2a47;
+  --luno-active-bg: #16395a;
+  --luno-active-fg: #7dd3fc;
+  --luno-popover-bg: #15203a;
+  --luno-shadow: 0 14px 36px rgb(0 0 0 / 0.55);
+  --luno-radius: 10px;
+  --luno-button-radius: 6px;
+  --luno-link: #7dd3fc;
+  --luno-code-bg: #17233d;
+  --luno-quote-border: #38bdf8;
+  --luno-table-border: #2c3c5c;
+  --luno-table-header-bg: #17233d;
+  --luno-match-bg: #fde047;
+  --luno-match-current-bg: #fb923c;
+}

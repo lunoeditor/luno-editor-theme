@@ -1,0 +1,37 @@
+/* Brutalist: thick black lines, hard shadows, loud yellow. */
+.luno[data-luno-theme='brutalist'],
+.luno-content[data-luno-theme='brutalist'] {
+  --luno-bg: #ffffff;
+  --luno-fg: #0a0a0a;
+  --luno-muted: #3f3f3f;
+  --luno-border: #0a0a0a;
+  --luno-accent: #1d3fff;
+  --luno-accent-fg: #ffffff;
+  --luno-toolbar-bg: #ffdd00;
+  --luno-toolbar-fg: #0a0a0a;
+  --luno-hover-bg: #ffffff;
+  --luno-active-bg: #0a0a0a;
+  --luno-active-fg: #ffdd00;
+  --luno-popover-bg: #ffffff;
+  --luno-shadow: 5px 5px 0 #0a0a0a;
+  --luno-radius: 0px;
+  --luno-button-radius: 0px;
+  --luno-font: Arial, Helvetica, sans-serif;
+  --luno-content-font: Arial, Helvetica, sans-serif;
+  --luno-link: #1d3fff;
+  --luno-code-bg: #f1f1f1;
+  --luno-quote-border: #0a0a0a;
+  --luno-table-border: #0a0a0a;
+  --luno-table-header-bg: #ffdd00;
+}
+.luno[data-luno-theme='brutalist'] { font-weight: 700; border-width: 3px; box-shadow: 8px 8px 0 #0a0a0a; }
+.luno[data-luno-theme='brutalist'] .luno-toolbar { border-bottom-width: 3px; gap: 4px; }
+.luno[data-luno-theme='brutalist'] .luno-toolbar .luno-button { border: 2px solid #0a0a0a; background: #ffffff; }
+.luno[data-luno-theme='brutalist'] .luno-toolbar .luno-button:hover:not(:disabled) { translate: -2px -2px; box-shadow: 2px 2px 0 #0a0a0a; }
+.luno[data-luno-theme='brutalist'] .luno-toolbar .luno-button[aria-pressed='true'] { background: #0a0a0a; color: #ffdd00; }
+.luno[data-luno-theme='brutalist'] .luno-select { border-width: 2px; }
+.luno[data-luno-theme='brutalist'] .luno-separator { width: 3px; }
+.luno[data-luno-theme='brutalist'] :is(.luno-popover, .luno-balloon) { border-width: 3px; }
+.luno[data-luno-theme='brutalist'] .luno-content { font-weight: 400; }
+.luno[data-luno-theme='brutalist'] .luno-content :is(h1, h2) { text-transform: uppercase; }
+.luno[data-luno-theme='brutalist'] .luno-statusbar { border-top-width: 3px; text-transform: uppercase; font-weight: 700; }

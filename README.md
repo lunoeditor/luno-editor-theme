@@ -1,0 +1,124 @@
+<p align="center">
+  <img src="assets/logo.svg" width="112" alt="Luno Editor logo">
+</p>
+
+<h1 align="center">Luno Editor Themes</h1>
+
+<p align="center">
+  <strong>Ten looks for <a href="https://github.com/lunoeditor/luno-editor">Luno Editor</a>. One line to switch.</strong><br>
+  Each theme changes shape, type and layout as well as color.
+</p>
+
+<p align="center">
+  <a href="https://github.com/lunoeditor/luno-editor-theme/actions/workflows/ci.yml"><img src="https://github.com/lunoeditor/luno-editor-theme/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license">
+  <img src="https://img.shields.io/badge/themes-10-5b4bdb.svg" alt="10 themes">
+  <img src="https://img.shields.io/badge/pure-CSS-1572b6.svg" alt="Pure CSS">
+</p>
+
+---
+
+## The collection
+
+| Theme | Mode | Character |
+| --- | --- | --- |
+| `aurora` | Light | Airy, with an indigo to teal accent line |
+| `midnight` | Dark | Deep navy for night writing |
+| `paper` | Light | Warm serif, centred toolbar, editorial rules |
+| `nord` | Light | Snow page, frost blues, dark toolbar |
+| `forest` | Dark | Mossy greens with leaf-shaped corners |
+| `sakura` | Light | Soft pink with pill buttons |
+| `brutalist` | Light | Thick black lines, hard shadows, loud yellow |
+| `glass` | Light | Frosted panels over a color wash |
+| `terminal` | Dark | Green phosphor, monospaced, square |
+| `contrast` | Dark | High contrast with heavy focus rings |
+
+**Readable by design:** in every theme, body text, muted text, links and accent buttons are tested to meet the WCAG AA contrast ratio of 4.5:1.
+
+## Install
+
+```bash
+npm install luno-editor luno-editor-theme
+```
+
+> **Not on npm yet.** Until the first release, clone this repository and [luno-editor](https://github.com/lunoeditor/luno-editor), run `npm install && npm run build` in each, then install both folders in your app.
+
+## Use
+
+```ts
+import { LunoEditor } from 'luno-editor';
+import 'luno-editor/style.css';
+import 'luno-editor-theme/midnight.css'; // or 'luno-editor-theme/all.css'
+
+new LunoEditor('#editor', { theme: 'midnight' });
+```
+
+### Switch at runtime
+
+```ts
+import { applyTheme, themes } from 'luno-editor-theme';
+import 'luno-editor-theme/all.css';
+
+applyTheme(editor, 'paper');  // an editor instance or any element
+applyTheme(editor, null);     // back to the default look
+
+themes.forEach(({ name, label, dark, swatch }) => {
+  // build your own theme picker
+});
+```
+
+### Style published content
+
+The same theme can dress the HTML you publish:
+
+```html
+<article class="luno-content" data-luno-theme="paper">
+  <!-- output of editor.getData() -->
+</article>
+```
+
+Load `luno-editor/style.css` and the theme's stylesheet on that page.
+
+## Make your own
+
+A theme is a block of CSS variables. Override only what you need.
+
+```css
+.luno[data-luno-theme='ocean'] {
+  --luno-bg: #f4fbff;
+  --luno-fg: #0b2a3c;
+  --luno-accent: #0369a1;
+  --luno-accent-fg: #ffffff;
+  --luno-toolbar-bg: #e0f2fe;
+  --luno-active-bg: #bae6fd;
+  --luno-radius: 16px;
+  --luno-content-font: Cambria, serif;
+}
+```
+
+```ts
+editor.setTheme('ocean');
+```
+
+| Group | Variables (prefix `--luno-`) |
+| --- | --- |
+| Surfaces | `bg` `fg` `muted` `border` `toolbar-bg` `toolbar-fg` `popover-bg` |
+| Interaction | `accent` `accent-fg` `hover-bg` `active-bg` `active-fg` |
+| Shape | `radius` `button-radius` `shadow` `min-height` |
+| Type | `font` `content-font` `mono-font` |
+| Content | `link` `code-bg` `quote-border` `table-border` `table-header-bg` `match-bg` `match-current-bg` |
+
+## Development
+
+```bash
+npm install
+npm run build
+npm run typecheck
+npm test
+```
+
+Publishing a GitHub release runs the `Publish to npm` workflow, which needs an `NPM_TOKEN` repository secret.
+
+## License
+
+[MIT](./LICENSE)

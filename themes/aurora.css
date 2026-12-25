@@ -1,0 +1,35 @@
+/* Aurora: airy light theme with an indigo to teal accent line. */
+.luno[data-luno-theme='aurora'],
+.luno-content[data-luno-theme='aurora'] {
+  --luno-bg: #ffffff;
+  --luno-fg: #1e1b3a;
+  --luno-muted: #6b6a85;
+  --luno-border: #e3e1f4;
+  --luno-accent: #5b4bdb;
+  --luno-accent-fg: #ffffff;
+  --luno-toolbar-bg: #faf9ff;
+  --luno-toolbar-fg: #3d3a63;
+  --luno-hover-bg: #efedfd;
+  --luno-active-bg: #e4e0fc;
+  --luno-active-fg: #3f31ad;
+  --luno-popover-bg: #ffffff;
+  --luno-shadow: 0 12px 32px rgb(91 75 219 / 0.18);
+  --luno-radius: 14px;
+  --luno-button-radius: 8px;
+  --luno-link: #4b3bd0;
+  --luno-code-bg: #f4f2fe;
+  --luno-quote-border: #a79cf2;
+  --luno-table-border: #dcd9f2;
+  --luno-table-header-bg: #f4f2fe;
+}
+.luno[data-luno-theme='aurora'] { box-shadow: 0 1px 2px rgb(30 27 58 / 0.05), 0 16px 40px rgb(30 27 58 / 0.07); }
+.luno[data-luno-theme='aurora']::before {
+  content: '';
+  position: absolute;
+  inset: -1px 14px auto;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, #5b4bdb, #c04bdb, #14b8a6);
+  z-index: 1;
+}
+.luno[data-luno-theme='aurora'] .luno-toolbar { padding: 10px 8px 8px; }

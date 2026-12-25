@@ -1,0 +1,31 @@
+/* Paper: warm, serif, editorial. The toolbar is a centred row between hairlines. */
+.luno[data-luno-theme='paper'],
+.luno-content[data-luno-theme='paper'] {
+  --luno-bg: #fbf7ee;
+  --luno-fg: #33291c;
+  --luno-muted: #7d6e58;
+  --luno-border: #e2d8c3;
+  --luno-accent: #8a4b1f;
+  --luno-accent-fg: #fffaf0;
+  --luno-toolbar-bg: #fbf7ee;
+  --luno-toolbar-fg: #5a4a34;
+  --luno-hover-bg: #f1e9d7;
+  --luno-active-bg: #eadcbc;
+  --luno-active-fg: #6a3712;
+  --luno-popover-bg: #fffcf5;
+  --luno-shadow: 0 8px 24px rgb(80 58 24 / 0.16);
+  --luno-radius: 3px;
+  --luno-button-radius: 2px;
+  --luno-content-font: 'Palatino Linotype', Palatino, 'Times New Roman', serif;
+  --luno-link: #7a3f14;
+  --luno-code-bg: #f3ecdb;
+  --luno-quote-border: #b8894f;
+  --luno-table-border: #d9ccb0;
+  --luno-table-header-bg: #f3ecdb;
+}
+.luno[data-luno-theme='paper'] { box-shadow: 0 2px 0 #efe7d4, 0 4px 0 #e8dfc9; }
+.luno[data-luno-theme='paper'] .luno-toolbar { justify-content: center; margin: 0 24px; padding: 8px 0; border-bottom: 3px double var(--luno-border); }
+.luno[data-luno-theme='paper'] .luno-body > .ProseMirror { padding: 28px 48px; line-height: 1.8; }
+.luno[data-luno-theme='paper'] .luno-content :is(h1, h2) { font-weight: 500; letter-spacing: 0.01em; }
+.luno[data-luno-theme='paper'] .luno-content blockquote { font-style: italic; }
+.luno[data-luno-theme='paper'] .luno-statusbar { justify-content: center; font-style: italic; }

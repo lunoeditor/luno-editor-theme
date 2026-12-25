@@ -1,0 +1,30 @@
+/* Sakura: soft pink, pill buttons, centred toolbar. */
+.luno[data-luno-theme='sakura'],
+.luno-content[data-luno-theme='sakura'] {
+  --luno-bg: #fffafb;
+  --luno-fg: #47232f;
+  --luno-muted: #94657a;
+  --luno-border: #f6cfda;
+  --luno-accent: #c2306a;
+  --luno-accent-fg: #ffffff;
+  --luno-toolbar-bg: #ffeef3;
+  --luno-toolbar-fg: #7c3450;
+  --luno-hover-bg: #ffdce7;
+  --luno-active-bg: #c2306a;
+  --luno-active-fg: #ffffff;
+  --luno-popover-bg: #ffffff;
+  --luno-shadow: 0 12px 30px rgb(194 48 106 / 0.2);
+  --luno-radius: 24px;
+  --luno-button-radius: 999px;
+  --luno-font: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  --luno-link: #b0245c;
+  --luno-code-bg: #ffeef3;
+  --luno-quote-border: #f08cae;
+  --luno-table-border: #f3c6d4;
+  --luno-table-header-bg: #ffeef3;
+}
+.luno[data-luno-theme='sakura'] { border-width: 2px; }
+.luno[data-luno-theme='sakura'] .luno-toolbar { justify-content: center; margin: 8px 8px 0; border: 0; border-radius: 22px; padding: 8px; }
+.luno[data-luno-theme='sakura'] .luno-separator { width: 5px; height: 5px; border-radius: 50%; background: #f08cae; }
+.luno[data-luno-theme='sakura'] :is(.luno-popover, .luno-balloon) { border-radius: 18px; }
+.luno[data-luno-theme='sakura'] .luno-statusbar { border-top-style: dotted; border-top-width: 2px; }

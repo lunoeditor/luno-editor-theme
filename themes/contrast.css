@@ -1,0 +1,34 @@
+/* High contrast: for low vision. Black, white and yellow with heavy focus rings. */
+.luno[data-luno-theme='contrast'],
+.luno-content[data-luno-theme='contrast'] {
+  color-scheme: dark;
+  --luno-bg: #000000;
+  --luno-fg: #ffffff;
+  --luno-muted: #e6e6e6;
+  --luno-border: #ffffff;
+  --luno-accent: #ffee00;
+  --luno-accent-fg: #000000;
+  --luno-toolbar-bg: #000000;
+  --luno-toolbar-fg: #ffffff;
+  --luno-hover-bg: #333333;
+  --luno-active-bg: #ffee00;
+  --luno-active-fg: #000000;
+  --luno-popover-bg: #000000;
+  --luno-shadow: 0 0 0 2px #ffffff;
+  --luno-radius: 4px;
+  --luno-button-radius: 2px;
+  --luno-link: #7fd8ff;
+  --luno-code-bg: #1c1c1c;
+  --luno-quote-border: #ffee00;
+  --luno-table-border: #ffffff;
+  --luno-table-header-bg: #222222;
+  --luno-match-bg: #00ffff;
+  --luno-match-current-bg: #ff9500;
+}
+.luno[data-luno-theme='contrast'] { border-width: 2px; font-size: 15px; }
+.luno[data-luno-theme='contrast'] :is(button, select, input, textarea):focus-visible { outline: 3px solid #ffee00; outline-offset: 2px; }
+.luno[data-luno-theme='contrast'] .luno-content { font-size: 18px; line-height: 1.75; }
+.luno[data-luno-theme='contrast'] .luno-content a { text-decoration-thickness: 2px; }
+.luno[data-luno-theme='contrast'] .luno-toolbar { border-bottom-width: 2px; }
+.luno[data-luno-theme='contrast'] .luno-toolbar .luno-button { border-color: #6b6b6b; }
+.luno[data-luno-theme='contrast'] .luno-button:disabled { opacity: 0.5; }

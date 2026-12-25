@@ -1,0 +1,55 @@
+{
+  "name": "luno-editor-theme",
+  "version": "0.1.0",
+  "description": "Ten themes for luno-editor",
+  "keywords": [
+    "luno-editor",
+    "editor",
+    "theme",
+    "css"
+  ],
+  "homepage": "https://github.com/lunoeditor/luno-editor-theme#readme",
+  "bugs": "https://github.com/lunoeditor/luno-editor-theme/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lunoeditor/luno-editor-theme.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./all.css": "./themes/all.css",
+    "./*.css": "./themes/*.css"
+  },
+  "files": [
+    "dist",
+    "themes"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "luno-editor": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "peerDependenciesMeta": {
+    "luno-editor": {
+      "optional": true
+    }
+  }
+}

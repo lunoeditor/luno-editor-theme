@@ -1,0 +1,43 @@
+/* Glass: frosted panels floating on a colour wash. */
+.luno[data-luno-theme='glass'],
+.luno-content[data-luno-theme='glass'] {
+  --luno-bg: #eef2ff;
+  --luno-fg: #172036;
+  --luno-muted: #4a5578;
+  --luno-border: rgb(255 255 255 / 0.75);
+  --luno-accent: #3b4cca;
+  --luno-accent-fg: #ffffff;
+  --luno-toolbar-bg: rgb(255 255 255 / 0.55);
+  --luno-toolbar-fg: #273255;
+  --luno-hover-bg: rgb(255 255 255 / 0.85);
+  --luno-active-bg: rgb(59 76 202 / 0.18);
+  --luno-active-fg: #25329b;
+  --luno-popover-bg: rgb(255 255 255 / 0.88);
+  --luno-shadow: 0 16px 40px rgb(45 56 120 / 0.25);
+  --luno-radius: 18px;
+  --luno-button-radius: 10px;
+  --luno-link: #2f3fb8;
+  --luno-code-bg: rgb(255 255 255 / 0.65);
+  --luno-quote-border: #8b95e8;
+  --luno-table-border: rgb(59 76 202 / 0.22);
+  --luno-table-header-bg: rgb(255 255 255 / 0.6);
+}
+.luno[data-luno-theme='glass'] {
+  background:
+    radial-gradient(at 0% 0%, #c7d2fe 0, transparent 55%),
+    radial-gradient(at 100% 10%, #fbcfe8 0, transparent 50%),
+    radial-gradient(at 60% 100%, #bae6fd 0, transparent 55%),
+    var(--luno-bg);
+  padding: 10px;
+  gap: 10px;
+  box-shadow: var(--luno-shadow);
+}
+.luno[data-luno-theme='glass'] :is(.luno-toolbar, .luno-find, .luno-body, .luno-source) {
+  border: 1px solid var(--luno-border);
+  border-radius: 14px;
+  background: rgb(255 255 255 / 0.55);
+  backdrop-filter: blur(16px) saturate(1.5);
+}
+.luno[data-luno-theme='glass'] :is(.luno-popover, .luno-balloon) { backdrop-filter: blur(20px); }
+.luno[data-luno-theme='glass'] .luno-statusbar { border: 0; padding-block: 0; }
+.luno[data-luno-theme='glass'].luno-fullscreen { border-radius: 0; }

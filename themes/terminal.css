@@ -1,0 +1,38 @@
+/* Terminal: green phosphor on black, everything monospaced and square. */
+.luno[data-luno-theme='terminal'],
+.luno-content[data-luno-theme='terminal'] {
+  color-scheme: dark;
+  --luno-bg: #050805;
+  --luno-fg: #7cfc8a;
+  --luno-muted: #4fae5c;
+  --luno-border: #1f5c2a;
+  --luno-accent: #7cfc8a;
+  --luno-accent-fg: #041004;
+  --luno-toolbar-bg: #0a120a;
+  --luno-toolbar-fg: #7cfc8a;
+  --luno-hover-bg: #12301a;
+  --luno-active-bg: #7cfc8a;
+  --luno-active-fg: #041004;
+  --luno-popover-bg: #081008;
+  --luno-shadow: 0 0 0 1px #2c7a39, 0 0 24px rgb(124 252 138 / 0.25);
+  --luno-radius: 0px;
+  --luno-button-radius: 0px;
+  --luno-font: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+  --luno-content-font: var(--luno-font);
+  --luno-mono-font: var(--luno-font);
+  --luno-link: #6ee7ff;
+  --luno-code-bg: #0e1c10;
+  --luno-quote-border: #2c7a39;
+  --luno-table-border: #1f5c2a;
+  --luno-table-header-bg: #0e1c10;
+  --luno-match-bg: #d9f99d;
+  --luno-match-current-bg: #facc15;
+}
+.luno[data-luno-theme='terminal'] .luno-toolbar { border-bottom-style: dashed; }
+.luno[data-luno-theme='terminal'] .luno-content { caret-color: #7cfc8a; font-size: 15px; text-shadow: 0 0 6px rgb(124 252 138 / 0.35); }
+.luno[data-luno-theme='terminal'] .luno-content h1::before { content: '# '; opacity: 0.55; }
+.luno[data-luno-theme='terminal'] .luno-content h2::before { content: '## '; opacity: 0.55; }
+.luno[data-luno-theme='terminal'] .luno-content h3::before { content: '### '; opacity: 0.55; }
+.luno[data-luno-theme='terminal'] .luno-content mark { text-shadow: none; }
+.luno[data-luno-theme='terminal'] .luno-statusbar { border-top-style: dashed; justify-content: flex-start; }
+.luno[data-luno-theme='terminal'] .luno-statusbar::before { content: '>_'; }
