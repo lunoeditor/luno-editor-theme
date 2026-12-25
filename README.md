@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/lunoeditor/luno-editor-theme/actions/workflows/ci.yml"><img src="https://github.com/lunoeditor/luno-editor-theme/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://www.npmjs.com/package/luno-editor-theme"><img src="https://img.shields.io/npm/v/luno-editor-theme.svg" alt="npm version"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license">
   <img src="https://img.shields.io/badge/themes-10-5b4bdb.svg" alt="10 themes">
   <img src="https://img.shields.io/badge/pure-CSS-1572b6.svg" alt="Pure CSS">
@@ -54,8 +55,6 @@
 ```bash
 npm install luno-editor luno-editor-theme
 ```
-
-> **Not on npm yet.** Until the first release, clone this repository and [luno-editor](https://github.com/lunoeditor/luno-editor), run `npm install && npm run build` in each, then install both folders in your app.
 
 ## Use
 
@@ -131,7 +130,7 @@ npm run typecheck
 npm test
 ```
 
-Releasing: bump `version` in `package.json`, then publish a GitHub release. The `Publish to npm` workflow uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers), so no token is stored. The first version has to be published by hand (`npm run build && npm publish --access public`). After that, add this repository and `publish.yml` as a trusted publisher in the package settings, and allow `npm publish`.
+Releasing: bump `version` in `package.json`, then publish a GitHub release. The `Publish to npm` workflow uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers), so no token is stored. Add this repository and `publish.yml` as a trusted publisher in the package settings on npm, and allow `npm publish`.
 
 ## License
 
